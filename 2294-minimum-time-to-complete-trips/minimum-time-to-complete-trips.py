@@ -9,7 +9,7 @@ def predicate(mid,time,total):
 class Solution:
     def minimumTime(self, time: list[int], totalTrips: int) -> int:
         low=1
-        high=10**14
+        high=min(time)*totalTrips
         ans=high
         while low<=high:
             mid=(low+high)//2
