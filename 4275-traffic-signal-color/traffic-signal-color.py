@@ -1,6 +1,5 @@
 class Solution:
     def trafficSignal(self, timer: int) -> str:
-        ans=""
         if timer==0:
             return "Green"
         elif timer==30:
@@ -9,4 +8,4 @@ class Solution:
             return "Red"
         else:
             return "Invalid"
-        #return ans
+        
